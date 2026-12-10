@@ -1,0 +1,20 @@
+{
+  "name": "contourpy",
+  "package": "contourpy",
+  "version": "1.0.0",
+  "title": "مكتبة contourpy للغة APL",
+  "description": "مكتبة contourpy للغة APL. كلمات عربية للغة APL تلف حزمة contourpy.",
+  "entry": "contourpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "contourpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "contourpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-contourpy"
+}
